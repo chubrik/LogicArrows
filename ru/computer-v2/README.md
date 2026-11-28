@@ -275,8 +275,6 @@
   из программ из списка выше
 - [Эмулятор на Python](https://github.com/farmer2010/Chubrik-processor-emulator) – написан
   участником сообщества Farmer_2010, автором нескольких программ из списка выше
-- [Эмулятор на C](https://github.com/KittenAmogus/ACPUEmulator) – написан участником сообщества
-  KittenAmogus, проект в разработке
 - [Дискорд-сервер](https://discord.gg/yR8aaJWWH5) и [Телеграм-канал](https://t.me/logic_arrows) –
   здесь обсуждают компьютер, делятся идеями и новыми программами
 - [Компьютер v1](../computer-v1/README.md) – ранняя версия компьютера, созданная по физическому

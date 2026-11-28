@@ -40,8 +40,8 @@ permanently. Thus, the RAM in its maximum configuration consists of the common p
 of 128 bytes each — exactly 32 KB in total. Unlike other ports, bank switching is only possible
 programmatically: writing to port `3F` during diskette loading does not switch the bank.
 
-Port `3E` has a dual purpose: when read, it serves as the input port; when written, it sets the
-output mode.
+Port `3E` has a dual purpose. When read, it serves as the input port. When written, it connects one
+or several output devices at the same time (see below).
 
 <table>
   <thead>

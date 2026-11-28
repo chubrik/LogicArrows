@@ -30,9 +30,9 @@ see [Programming](programming.md).
 
 ## RAM
 The computer’s memory is 256 bytes of RAM. The unit of stored information is one byte, and the
-memory access address is also one byte. Input port `3E` is connected to the keyboard. Output port
-`3F` allows switching between different output devices. The address range `40...5F` is shared video
-memory.
+memory access address is also one byte. Port `3E` handles input. Port `3F` switches between output
+devices (see below). Only one of them can be connected at a time. If the display is connected, the
+address range `40...5F` works as shared video memory.
 
 <img src="img/ram.jpg" width="70%" alt="RAM">
 <br><br>
