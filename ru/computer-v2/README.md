@@ -77,7 +77,7 @@
           <b>Игра «Арканоид»</b>
         </a><br>
         Отбивайте мяч платформой, чтобы разбить все блоки на экране. Автор —
-        <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
       <td valign="top">
         <a href="https://github.com/mihail-moseev/program_for_computer_in_logic-arrows/blob/main/computer%20v2/programs/code%20arkanoid.asm">
@@ -115,7 +115,7 @@
           <b>3D-лабиринт</b>
         </a><br>
         Прогулка по лабиринту от первого лица. Цветной рейкастинг позволяет чувствовать дистанцию.
-        Автор — <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        Автор — <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
       <td valign="top">
         <a href="https://github.com/farmer2010/Chubrik-processor-emulator/blob/main/programs/farmer_2010/XO_bot.asm">
@@ -124,7 +124,7 @@
         </a><br>
         Соберите линию из трёх, играя против бота. Также есть
         <a href="https://github.com/farmer2010/Chubrik-processor-emulator/blob/main/programs/farmer_2010/XO_pvp.asm">версия для двоих</a>. Автор —
-        <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
     </tr>
     <tr>
@@ -134,7 +134,7 @@
           <b>1D клеточный автомат</b>
         </a><br>
         Введите правило в двоичном виде и наблюдайте за эволюцией клеток на дисплее. Автор —
-        <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
       <td valign="top">
         <a href="https://github.com/mihail-moseev/program_for_computer_in_logic-arrows/blob/main/computer%20v2/programs/code%20minesweeper.asm">
@@ -179,7 +179,7 @@
         </a><br>
         Муравей ползает по дисплею, перекрашивает клетки и поворачивает по простому правилу,
         порождая сложный узор. Автор —
-        <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
     </tr>
     <tr>
@@ -197,7 +197,7 @@
           <b>Генератор лабиринтов</b>
         </a><br>
         Генерирует на дисплее случайный лабиринт методом поиска с возвратом. Автор —
-        <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
       <td valign="top">
         <a href="asm/prime-numbers.asm">
@@ -258,6 +258,32 @@
         Михаил Мосеев</a>.<br><br>
       </td>
     </tr>
+    <tr>
+      <td valign="top">
+        <a href="asm/community/calculator.asm">
+          <img src="../../computer-v2/img/calculator.jpg" alt="Калькулятор"><br>
+          <b>Калькулятор</b>
+        </a><br>
+        Складывает, вычитает, умножает и делит числа в терминале: до 15 цифр до точки и до 15 после
+        неё. Автор — <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
+      </td>
+      <td valign="top">
+        <a href="asm/community/digit-recognition.asm">
+          <img src="../../computer-v2/img/digit-recognition.jpg" alt="Распознавание цифр"><br>
+          <b>Распознавание цифр</b>
+        </a><br>
+        Нейросеть распознаёт нарисованную на дисплее цифру и выводит её на цифровой индикатор.
+        Автор — <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
+      </td>
+      <td valign="top">
+        <a href="asm/community/mandelbrot.asm">
+          <img src="../../computer-v2/img/mandelbrot.jpg" alt="Множество Мандельброта"><br>
+          <b>Множество Мандельброта</b>
+        </a><br>
+        Вычисляет множество Мандельброта и рисует его в терминале. На выполнение требуется несколько
+        часов. Автор — <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
+      </td>
+    </tr>
   </thead>
 </table>
 <br>
@@ -274,7 +300,7 @@
 - [Программы от Nnican](https://github.com/NnicanBuak/LogicArrows) – репозиторий автора одной
   из программ из списка выше
 - [Эмулятор на Python](https://github.com/farmer2010/Chubrik-processor-emulator) – написан
-  участником сообщества Farmer_2010, автором нескольких программ из списка выше
+  участником сообщества farmer_2010, автором нескольких программ из списка выше
 - [Дискорд-сервер](https://discord.gg/yR8aaJWWH5) и [Телеграм-канал](https://t.me/logic_arrows) –
   здесь обсуждают компьютер, делятся идеями и новыми программами
 - [Компьютер v1](../computer-v1/README.md) – ранняя версия компьютера, созданная по физическому

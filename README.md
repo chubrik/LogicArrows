@@ -225,4 +225,4 @@ own assembler, and the source code of all programs.
 ## <a name="license"></a>License
 
 The project is distributed under the [MIT](LICENSE) license. Programs by community members featured
-in the computer showcases belong to their authors and live in their own repositories.
+in the computer showcases belong to their authors.

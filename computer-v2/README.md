@@ -77,7 +77,7 @@ To run your own program on the computer, see [Programming](programming.md).
           <b>Arkanoid Game</b>
         </a><br>
         Bounce the ball with the paddle to break all the bricks on the screen. Author:
-        <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
       <td valign="top">
         <a href="https://github.com/mihail-moseev/program_for_computer_in_logic-arrows/blob/main/computer%20v2/programs/code%20arkanoid.asm">
@@ -115,7 +115,7 @@ To run your own program on the computer, see [Programming](programming.md).
           <b>3D Maze</b>
         </a><br>
         Walk through a maze in first-person view. Color raycasting lets you feel the distance.
-        Author: <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        Author: <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
       <td valign="top">
         <a href="https://github.com/farmer2010/Chubrik-processor-emulator/blob/main/programs/farmer_2010/XO_bot.asm">
@@ -124,7 +124,7 @@ To run your own program on the computer, see [Programming](programming.md).
         </a><br>
         Line up three in a row playing against the bot. There is also a
         <a href="https://github.com/farmer2010/Chubrik-processor-emulator/blob/main/programs/farmer_2010/XO_pvp.asm">version for two</a>. Author:
-        <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
     </tr>
     <tr>
@@ -134,7 +134,7 @@ To run your own program on the computer, see [Programming](programming.md).
           <b>1D Cellular Automaton</b>
         </a><br>
         Enter a rule in binary and watch the cells evolve on the display. Author:
-        <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
       <td valign="top">
         <a href="https://github.com/mihail-moseev/program_for_computer_in_logic-arrows/blob/main/computer%20v2/programs/code%20minesweeper.asm">
@@ -180,7 +180,7 @@ To run your own program on the computer, see [Programming](programming.md).
         </a><br>
         The ant crawls across the display, repainting the cells and turning by a simple rule that
         produces a complex pattern. Author:
-        <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
     </tr>
     <tr>
@@ -198,7 +198,7 @@ To run your own program on the computer, see [Programming](programming.md).
           <b>Maze Generator</b>
         </a><br>
         Generates a random maze on the display using the backtracking algorithm. Author:
-        <a href="https://github.com/farmer2010">Farmer_2010</a>.<br><br>
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
       <td valign="top">
         <a href="asm/prime-numbers.asm">
@@ -260,6 +260,33 @@ To run your own program on the computer, see [Programming](programming.md).
         Mikhail Moseev</a>.<br><br>
       </td>
     </tr>
+    <tr>
+      <td valign="top">
+        <a href="asm/community/calculator.asm">
+          <img src="img/calculator.jpg" alt="Calculator"><br>
+          <b>Calculator</b>
+        </a><br>
+        Adds, subtracts, multiplies and divides numbers in the terminal: up to 15 digits before the
+        point and up to 15 after it. Author:
+        <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
+      </td>
+      <td valign="top">
+        <a href="asm/community/digit-recognition.asm">
+          <img src="img/digit-recognition.jpg" alt="Digit Recognition"><br>
+          <b>Digit Recognition</b>
+        </a><br>
+        A neural network recognizes a digit drawn on the display and outputs it to the digital
+        indicator. Author: <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
+      </td>
+      <td valign="top">
+        <a href="asm/community/mandelbrot.asm">
+          <img src="img/mandelbrot.jpg" alt="Mandelbrot Set"><br>
+          <b>Mandelbrot Set</b>
+        </a><br>
+        Computes the Mandelbrot set and draws it in the terminal. It takes several hours to run.
+        Author: <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
+      </td>
+    </tr>
   </thead>
 </table>
 <br>
@@ -276,7 +303,7 @@ To run your own program on the computer, see [Programming](programming.md).
 - [Programs by Nnican](https://github.com/NnicanBuak/LogicArrows) – repository by the author of one
   of the programs listed above
 - [Python emulator](https://github.com/farmer2010/Chubrik-processor-emulator) – written by community
-  member Farmer_2010, the author of several programs listed above
+  member farmer_2010, the author of several programs listed above
 - [Discord server](https://discord.gg/zw2sRUGu5y) and [Telegram channel](https://t.me/logic_arrows)
   – where people discuss the computer and share ideas and new programs
 - [Computer v1](../computer-v1/README.md) – early version of the computer, based on a physical
