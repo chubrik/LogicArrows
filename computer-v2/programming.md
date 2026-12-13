@@ -60,7 +60,11 @@ my_data db 1, 2, 3, 0x4, "abc"  ; Declare a data area using the "db" keyword. Th
 my_data_size equ $ - my_data    ; "$" denotes the current address in the code. By subtracting the
                                 ; my_data address, we get the size of the data area, which we assign
                                 ; to the my_data_size constant.
+
+.bank MY_BANK                   ; Start the next memory bank: the code is padded with zeros up to
+                                ; its beginning, and the MY_BANK constant gets the bank number. *
 ```
+<i>* For more details on memory banks, see [RAM](specification.md#ram).</i>
 <br><br>
 
 
@@ -250,4 +254,4 @@ column).
     </tr>
   </tbody>
 </table>
-<i>* The opcode is reserved for future use</i>
+<i>* The opcode is reserved for future use.</i>

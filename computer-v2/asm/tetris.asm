@@ -18,18 +18,18 @@ INI_BUFFER_PTR  equ buffer_end              ; Address of the end of the piece bu
 INI_DISPLAY_PTR equ display_b + 7           ; Address of the end of the piece area on the display
 
 ; Memory banks
-BANK_SHOW       equ 1                       ; Collision check and display output
-BANK_DOWN       equ 1                       ; Shifting the piece down
-BANK_STEP       equ 2                       ; Keyboard polling and step control
-BANK_LEFT       equ 2                       ; Shifting the piece left
-BANK_RIGHT      equ 2                       ; Shifting the piece right
-BANK_TURN_2     equ 3                       ; Continuation of piece rotation and rotation data
-BANK_TURN_1     equ 4                       ; Start of piece rotation
-BANK_DROP       equ 4                       ; Tower collapse
-BANK_BLOCK      equ 5                       ; Locking the piece
-BANK_INIT       equ 5                       ; Drawing the playing field
-BANK_MINO       equ 6                       ; Proceed to the next piece
-BANK_TITLE      equ 6                       ; Output the game title to the terminal
+BANK_SHOW       equ BANK_1                  ; Collision check and display output
+BANK_DOWN       equ BANK_1                  ; Shifting the piece down
+BANK_STEP       equ BANK_2                  ; Keyboard polling and step control
+BANK_LEFT       equ BANK_2                  ; Shifting the piece left
+BANK_RIGHT      equ BANK_2                  ; Shifting the piece right
+BANK_TURN_2     equ BANK_3                  ; Continuation of piece rotation and rotation data
+BANK_TURN_1     equ BANK_4                  ; Start of piece rotation
+BANK_DROP       equ BANK_4                  ; Tower collapse
+BANK_BLOCK      equ BANK_5                  ; Locking the piece
+BANK_INIT       equ BANK_5                  ; Drawing the playing field
+BANK_MINO       equ BANK_6                  ; Proceed to the next piece
+BANK_TITLE      equ BANK_6                  ; Output the game title to the terminal
 
 
 
@@ -144,6 +144,7 @@ display_b       db  0b10010010, 0b01001001, ; ██    ██    ██    █�
 ;===================================================================================================
 ; Memory Bank #1: BANK_SHOW, BANK_DOWN
 ;===================================================================================================
+.bank BANK_1
 
 ; BANK_SHOW - Collision check and display output. The piece is already in the buffer.
 
@@ -257,13 +258,12 @@ down_shown:         ld c, buffer_ptr
                     st a, need_block
                     jmp step_next
 
-void1           db  0, 0, 0, 0, 0, 0, 0, 0
-
 
 
 ;===================================================================================================
 ; Memory Bank #2: BANK_STEP, BANK_LEFT, BANK_RIGHT
 ;===================================================================================================
+.bank BANK_2
 
 ; BANK_STEP - Keyboard polling and step control
 
@@ -380,13 +380,12 @@ right_shown:        ld a, column
                     st a, column
                     jmp step_next
 
-void2           db  0, 0, 0, 0, 0
-
 
 
 ;===================================================================================================
 ; Memory Bank #3: BANK_TURN_2
 ;===================================================================================================
+.bank BANK_3
 
 ; Continuation of piece rotation and rotation data
 
@@ -459,6 +458,7 @@ turn_l3         db  turn_l0, 0b00000000, 0b00100000, 0b00100000, 0b01100000
 ;===================================================================================================
 ; Memory Bank #4: BANK_TURN_1, BANK_DROP
 ;===================================================================================================
+.bank BANK_4
 
 ; BANK_TURN_1 - Start of piece rotation
 
@@ -589,13 +589,12 @@ drop3_loop:         st b, d
 ; Jump to the next piece
                     jmp mino_next
 
-void4           db  0, 0, 0
-
 
 
 ;===================================================================================================
 ; Memory Bank #5: BANK_BLOCK, BANK_INIT
 ;===================================================================================================
+.bank BANK_5
 
 ; BANK_BLOCK - Locking the piece
 
@@ -714,13 +713,12 @@ init_area_loop:     st a, c
                     ldi d, mino_start
                     jmp set_bank
 
-void5           db  0, 0, 0, 0, 0, 0, 0, 0, 0
-
 
 
 ;===================================================================================================
 ; Memory Bank #6: BANK_MINO, BANK_TITLE
 ;===================================================================================================
+.bank BANK_6
 
 ; BANK_MINO - Proceed to the next piece
 

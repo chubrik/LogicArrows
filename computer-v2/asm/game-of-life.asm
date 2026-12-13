@@ -6,13 +6,6 @@
 
 
 
-; Constants
-BANK_INNER      equ 1                       ; Memory bank #1
-BANK_MAIN       equ 2                       ; Memory bank #2
-BANK_OUTER      equ 3                       ; Memory bank #3
-
-
-
 ;===================================================================================================
 ; Common memory area - address space 0x00...0x7F.
 ; Contains: code for displaying the game title in the terminal, memory bank switcher, ports,
@@ -119,6 +112,7 @@ frame_cache     db  0b01100000, 0b00000000, ;   ████                    
 ; BANK_INNER - Memory Bank #1 - address space 0x80...0xFF.
 ; Contains the logic for processing all display rows except the top and bottom ones.
 ;===================================================================================================
+.bank BANK_INNER
 
 ; Start processing a display row
 inner_begin:        ldi b, inner_center
@@ -251,8 +245,6 @@ inner_end:          ldi c, BANK_MAIN
                     ldi d, main_calc
                     jmp set_bank
 
-void1           db  0, 0, 0, 0
-
 
 
 ;===================================================================================================
@@ -261,6 +253,7 @@ void1           db  0, 0, 0, 0
 ; rows, calculation and display of the next frame, incrementing the digital indicator, and proceed
 ; to the next iteration.
 ;===================================================================================================
+.bank BANK_MAIN
 
 ; Switch to the next display row. To do this, swap the references to the counter areas: the current
 ; row becomes the row above, the row below becomes the current row, and the row above becomes the
@@ -409,6 +402,7 @@ main_rnd_loop:      rnd c
 ; BANK_OUTER - Memory Bank #3 - address space 0x80...0xFF.
 ; Contains the logic for processing the top and bottom rows of the display.
 ;===================================================================================================
+.bank BANK_OUTER
 
 ; Prepare to process the top row of the display
 outer_up:           ldi c, display

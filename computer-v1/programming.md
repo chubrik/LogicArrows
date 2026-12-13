@@ -250,4 +250,4 @@ from the [prototype processor](https://habr.com/p/590821/).
     </tr>
   </tbody>
 </table>
-<i>* The opcode is reserved for future use</i>
+<i>* The opcode is reserved for future use.</i>
