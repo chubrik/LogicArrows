@@ -287,6 +287,17 @@ To run your own program on the computer, see [Programming](programming.md).
         Author: <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
     </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://github.com/saymonnet1/mk61_logic-arrows/blob/main/mk61_online_stack12x4.asm">
+          <img src="img/mk-61.jpg" alt="MK-61 Calculator"><br>
+          <b>MK-61 Calculator</b>
+        </a><br>
+        Emulates the programmable calculator Elektronika MK-61: the stack, scientific functions,
+        memory registers and programming mode. Author:
+        <a href="https://github.com/saymonnet1">saymonnet1</a>.<br><br>
+      </td>
+    </tr>
   </thead>
 </table>
 <br>
@@ -302,6 +313,8 @@ To run your own program on the computer, see [Programming](programming.md).
   – repository by the author of several programs listed above
 - [Programs by Nnican](https://github.com/NnicanBuak/LogicArrows) – repository by the author of one
   of the programs listed above
+- [MK-61 Calculator](https://github.com/saymonnet1/mk61_logic-arrows) – repository by community
+  member saymonnet1 with a detailed description of the program
 - [Python emulator](https://github.com/farmer2010/Chubrik-processor-emulator) – written by community
   member farmer_2010, the author of several programs listed above
 - [Discord server](https://discord.gg/zw2sRUGu5y) and [Telegram channel](https://t.me/logic_arrows)

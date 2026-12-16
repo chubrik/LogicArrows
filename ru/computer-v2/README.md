@@ -284,6 +284,17 @@
         часов. Автор — <a href="https://github.com/farmer2010">farmer_2010</a>.<br><br>
       </td>
     </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://github.com/saymonnet1/mk61_logic-arrows/blob/main/mk61_online_stack12x4.asm">
+          <img src="../../computer-v2/img/mk-61.jpg" alt="Калькулятор МК-61"><br>
+          <b>Калькулятор МК-61</b>
+        </a><br>
+        Эмулирует программируемый калькулятор «Электроника МК-61»: стек, научные функции,
+        регистры памяти и режим программирования. Автор —
+        <a href="https://github.com/saymonnet1">saymonnet1</a>.<br><br>
+      </td>
+    </tr>
   </thead>
 </table>
 <br>
@@ -299,6 +310,8 @@
   – репозиторий автора нескольких программ из списка выше
 - [Программы от Nnican](https://github.com/NnicanBuak/LogicArrows) – репозиторий автора одной
   из программ из списка выше
+- [Калькулятор МК-61](https://github.com/saymonnet1/mk61_logic-arrows) – репозиторий участника
+  сообщества saymonnet1 с подробным описанием программы
 - [Эмулятор на Python](https://github.com/farmer2010/Chubrik-processor-emulator) – написан
   участником сообщества farmer_2010, автором нескольких программ из списка выше
 - [Дискорд-сервер](https://discord.gg/yR8aaJWWH5) и [Телеграм-канал](https://t.me/logic_arrows) –
